@@ -7,42 +7,42 @@
 	<!-- Blazor & WebAssembly -->
 	<PackageVersion Include="BlazorPro.BlazorSize" Version="9.0.0" />
 	<PackageVersion Include="Blazored.LocalStorage" Version="4.5.0" />
-	<PackageVersion Include="Microsoft.AspNetCore.Components.Authorization" Version="10.0.15" />
-	<PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.15" />
-	<PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="11.0.0" />
-	<PackageVersion Include="Microsoft.NET.ILLink.Tasks" Version="11.0.0" />
-	<PackageVersion Include="Microsoft.NET.Sdk.WebAssembly.Pack" Version="11.0.0" />
+	<PackageVersion Include="Microsoft.AspNetCore.Components.Authorization" Version="10.0.16" />
+	<PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.16" />
+	<PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="11.0.1" />
+	<PackageVersion Include="Microsoft.NET.ILLink.Tasks" Version="11.0.1" />
+	<PackageVersion Include="Microsoft.NET.Sdk.WebAssembly.Pack" Version="11.0.1" />
 
 	<!-- ASP.NET Core -->
-	<PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.15" />
-	<PackageVersion Include="Microsoft.AspNetCore.Identity" Version="2.3.14" />
-	<PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.15" />
+	<PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.16" />
+	<PackageVersion Include="Microsoft.AspNetCore.Identity" Version="2.3.15" />
+	<PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16" />
 	<PackageVersion Include="Microsoft.AspNetCore.Mvc.Versioning.ApiExplorer" Version="5.1.0" />
-	<PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+	<PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
 
 	<!-- Entity Framework Core -->
-	<PackageVersion Include="Microsoft.EntityFrameworkCore" Version="10.0.15" />
-	<PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15" />
+	<PackageVersion Include="Microsoft.EntityFrameworkCore" Version="10.0.16" />
+	<PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16" />
 	<PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
 
 	<!-- Microsoft Extensions -->
-	<PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.0" />
-	<PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
-	<PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.0" />
-	<PackageVersion Include="Microsoft.Extensions.Identity.Stores" Version="11.0.0" />
-	<PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
-	<PackageVersion Include="Microsoft.JSInterop" Version="10.0.15" />
+	<PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.1" />
+	<PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+	<PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.1" />
+	<PackageVersion Include="Microsoft.Extensions.Identity.Stores" Version="11.0.1" />
+	<PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
+	<PackageVersion Include="Microsoft.JSInterop" Version="10.0.16" />
 
 	<!-- Serilog -->
-	<PackageVersion Include="Serilog.AspNetCore" Version="11.0.0" />
+	<PackageVersion Include="Serilog.AspNetCore" Version="11.0.1" />
 	<PackageVersion Include="Serilog.Enrichers.AssemblyName" Version="2.0.0" />
 	<PackageVersion Include="Serilog.Enrichers.Environment" Version="3.0.1" />
 	<PackageVersion Include="Serilog.Enrichers.Process" Version="3.0.0" />
 	<PackageVersion Include="Serilog.Enrichers.Thread" Version="4.0.0" />
-	<PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.0" />
-	<PackageVersion Include="Serilog.Extensions.Logging" Version="11.0.0" />
-	<PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
-	<PackageVersion Include="Serilog.Sinks.File" Version="7.0.0" />
+	<PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.1" />
+	<PackageVersion Include="Serilog.Extensions.Logging" Version="11.0.1" />
+	<PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
+	<PackageVersion Include="Serilog.Sinks.File" Version="8.0.0" />
 
 	<!-- Mediator -->
 	<PackageVersion Include="Mediator.Abstractions" Version="3.0.2" />
